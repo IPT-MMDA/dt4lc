@@ -21,6 +21,7 @@ All notable changes to DT4LC are listed here, newest first. The format is based 
 - The host scripts follow any branch: the image tag is derived from it, a branch other than `master` is checked out as `origin/<branch>`, and the `www` redirect is written only for an apex domain.
 - The `Release gate` admits `deploy/gcp/` and the workflow test in `docs/*` and `ci/*` pull requests (CONTRIBUTING).
 - `startup.sh` takes each input from an environment variable first (`DT4LC_DOMAIN`, `DT4LC_REF`, `DT4LC_IMAGE_TAG`), then from the instance attribute when the Google metadata server answers, then from the default, so it no longer stops off Google Cloud. It picks Docker's repository for Debian or Ubuntu, and it reads its whole text before running any of it, so a prompt cannot swallow the rest of a script fed over SSH.
+- The Zenodo metadata names the funding: the description says the software was developed within the Ukrainian-Swiss project DT4LC No. IZURZ2_224912, with links to the SNSF grant page and to <https://dt4lc.org>, and the record carries the SNSF award.
 
 ## [0.6.2] - 2026-11-03
 
