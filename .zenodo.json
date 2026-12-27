@@ -50,7 +50,7 @@
       "name": "Poussin, Charlotte"
     }
   ],
-  "description": "A cognitive digital twin framework for land cover change detection and vegetation analysis using satellite imagery, machine learning, and LLM-powered orchestration. Developed at the Department of Mathematical Modelling and Data Analysis, Igor Sikorsky Kyiv Polytechnic Institute.",
+  "description": "A cognitive digital twin framework for land cover change detection and vegetation analysis using satellite imagery, machine learning, and LLM-powered orchestration. Developed at the Department of Mathematical Modelling and Data Analysis, Igor Sikorsky Kyiv Polytechnic Institute, within the Ukrainian-Swiss project DT4LC No. IZURZ2_224912 (<a href=\"https://data.snf.ch/grants/grant/224912\">SNSF grant 224912</a>), funded by the Swiss National Science Foundation. Project website and public demo: <a href=\"https://dt4lc.org\">https://dt4lc.org</a>.",
   "keywords": [
     "digital-twin",
     "land-cover",
@@ -72,6 +72,11 @@
       "identifier": "https://github.com/IPT-MMDA/dt4lc",
       "relation": "isSupplementTo",
       "resource_type": "software"
+    }
+  ],
+  "grants": [
+    {
+      "id": "10.13039/501100001711::224912"
     }
   ]
 }
